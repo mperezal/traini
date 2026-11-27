@@ -9,7 +9,7 @@
 </head>
 <header>
 <link rel="icon" type="image/ico" href="/images/favicon.ico"/>
-<a href="https://trainild.com/" ><img src="images\traini.png"class="logo"></a>
+<a href="https://trainild.com/" ><img src="images/traini.png" class="logo"></a>
   <input type="checkbox" id="check">
 <label for="check" class="mostrar-menu">
     &#8801
